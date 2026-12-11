@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.bouvet-apps",
+    "module": "app-text-improve",
+    "version": "1.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "app-text-improve-1.1.1.jar",
+          "url": "app-text-improve-1.1.1.jar",
+          "size": 3304245,
+          "sha512": "aac860e766db6a62a16db71ca4fda03081a6ac5678e6b94fd375655b3f8eebb2014a767896053b6fe4e1ef75f2c4ce911c77cdcc244553a575f4bb6416f199c8",
+          "sha256": "bf624e0db73598e20da92b0680984cb79c2be66c01b17b8af49938bbaf9fae25",
+          "sha1": "e37f6d83584b9955bcdeaa76e19ff5dfe8b263bf",
+          "md5": "ad18d5ec51b51945be3af47bf2c272ef"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.enonic.xp",
+          "module": "core-api",
+          "version": {
+            "requires": "7.14.4"
+          }
+        },
+        {
+          "group": "com.enonic.xp",
+          "module": "portal-api",
+          "version": {
+            "requires": "7.14.4"
+          }
+        },
+        {
+          "group": "com.enonic.xp",
+          "module": "lib-auth",
+          "version": {
+            "requires": "7.14.4"
+          }
+        },
+        {
+          "group": "com.enonic.xp",
+          "module": "lib-content",
+          "version": {
+            "requires": "7.14.4"
+          }
+        },
+        {
+          "group": "com.enonic.xp",
+          "module": "lib-context",
+          "version": {
+            "requires": "7.14.4"
+          }
+        },
+        {
+          "group": "com.enonic.xp",
+          "module": "lib-i18n",
+          "version": {
+            "requires": "7.14.4"
+          }
+        },
+        {
+          "group": "com.enonic.xp",
+          "module": "lib-portal",
+          "version": {
+            "requires": "7.14.4"
+          }
+        },
+        {
+          "group": "com.enonic.xp",
+          "module": "lib-websocket",
+          "version": {
+            "requires": "7.14.4"
+          }
+        },
+        {
+          "group": "com.enonic.lib",
+          "module": "lib-cache",
+          "version": {
+            "requires": "2.2.1"
+          }
+        },
+        {
+          "group": "com.enonic.lib",
+          "module": "lib-http-client",
+          "version": {
+            "requires": "3.2.2"
+          }
+        },
+        {
+          "group": "com.enonic.lib",
+          "module": "lib-thymeleaf",
+          "version": {
+            "requires": "2.1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "app-text-improve-1.1.1.jar",
+          "url": "app-text-improve-1.1.1.jar",
+          "size": 3304245,
+          "sha512": "aac860e766db6a62a16db71ca4fda03081a6ac5678e6b94fd375655b3f8eebb2014a767896053b6fe4e1ef75f2c4ce911c77cdcc244553a575f4bb6416f199c8",
+          "sha256": "bf624e0db73598e20da92b0680984cb79c2be66c01b17b8af49938bbaf9fae25",
+          "sha1": "e37f6d83584b9955bcdeaa76e19ff5dfe8b263bf",
+          "md5": "ad18d5ec51b51945be3af47bf2c272ef"
+        }
+      ]
+    }
+  ]
+}
